@@ -1,0 +1,68 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Python tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+
+# IDEs/Editors
+.idea/
+.vscode/
+.history/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Env/config
+.env
+.env.*
+*.env
+.python-version
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Additional tool caches
+.cache/
+.pylint.d/
+.pyre/
+.pytype/
+.hypothesis/
+
+# Coverage artifacts
+coverage/
+.coverage.*
+
+# Editor swap/merge files
+*.swp
+*.swo
+*.orig
+
+# Output/data files produced by this project
+phones.txt
+resultados.csv
+envios.csv
+logs/
